@@ -78,4 +78,5 @@ Create a modern, visually appealing and functional website that allows the compa
 
 # 👨‍💻 Developed by
 
-Matheus Wolf
+Projeto desenvolvido por **Matheus Wolf**  
+Back-end developer focado em Python e desenvolvimento web.
